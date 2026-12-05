@@ -109,7 +109,7 @@ const teamData: TeamMember[] = [
     id: 8,
     name: "David Silvestre",
     role: "Membro",
-    department: "Software / Informática",
+    department: "Marketing",
     descriptionPt: "Licenciatura em Engenharia Informática Membro desde 04/01/2026.",
     descriptionEn: "Computer Engineering Member since 04/01/2026.",
     photoUrl: fotoDavidSilvestre,
@@ -130,7 +130,7 @@ const teamData: TeamMember[] = [
   {
     id: 11,
     name: "André Cristina",
-    role: "Membro",
+    role: "Líder de Departamento",
     department: "Vehicle Dynamics",
     descriptionPt: "Engenharia Mecânica Membro desde 04/01/2026.",
     descriptionEn: "Mechanical Engineering Member since 04/01/2026.",
@@ -174,7 +174,7 @@ const teamData: TeamMember[] = [
   {
     id: 19,
     name: "Afonso Rodrigues",
-    role: "Líder de Departamento",
+    role: "Membro",
     department: "Vehicle Dynamics",
     descriptionPt: "Engenharia Mecânica Membro desde 17/02/2026.",
     descriptionEn: "Mechanical Engineering Member since 17/02/2026.",
